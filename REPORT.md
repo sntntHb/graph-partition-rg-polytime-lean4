@@ -24,7 +24,7 @@ From Section 3 (p. 11) of Xu (2016), in the context of maximum bisections and th
 
 A systematic audit was conducted across the verbatim 20-page paper, web/arXiv/zbMATH/Google Scholar search, and the OpenAlex citation graph for Xu (2016) (`W2555329167`, 13 citing works through December 2026):
 
-- *Problem 3.1 (computing $r(G)$ in polynomial time)*: **Genuinely open through December 2026.** None of the 13 citing works or subsequent papers on maximum bisections, Bollobás–Scott partitions, or matching-based bisection bounds resolve or address the algorithmic complexity of $r(G)$.
+- Problem 3.1 (computing $r(G)$ in polynomial time): **Genuinely open through December 2026.** None of the 13 citing works or subsequent papers on maximum bisections, Bollobás–Scott partitions, or matching-based bisection bounds resolve or address the algorithmic complexity of $r(G)$.
 - **Other problems in Xu (2016) checked during triage**:
   - The triangle-free and $K_{2,3}$-free strengthening of Theorem 4.3 was answered negatively by Chunlei Zu (2020/2022) — skipped.
   - Degree-constrained bisection results related to Conjecture 3.3 / Problem 4.1 saw recent progress by Jie Ma and Hehui Wu (`arXiv:2504.15096`, *Advances in Combinatorics* 2026).
@@ -46,7 +46,7 @@ For any maximum matching $M$ of $G$, let $U(M) = V \setminus V(M)$ be the set of
 - If $d \ge 2$, then
   $$r(M) = \min\!\left(\left\lfloor \frac{d}{2} \right\rfloor,\; d - L(M)\right).$$
 
-*Proof.* Every valid pairing pairs elements from distinct $\sim_M$-classes. By a counting argument on the largest class $C^{\ast}$ (of size $L(M)$), at most $d - L(M)$ pairs can be formed (since every pair uses at least one vertex outside $C^{\ast}$), and trivially at most $\lfloor d/2 \rfloor$ disjoint pairs fit in $d$ vertices. Conversely, greedily pairing one vertex from a currently largest class with one vertex from a second distinct class maintains the invariant that the maximum class size stays at most half the remaining vertices once it drops below or equals half, achieving $\min(\lfloor d/2 \rfloor, d - L(M))$ pairs. $\square$
+**Proof.** Every valid pairing pairs elements from distinct $\sim_M$-classes. By a counting argument on the largest class $C^{\ast}$ (of size $L(M)$), at most $d - L(M)$ pairs can be formed (since every pair uses at least one vertex outside $C^{\ast}$), and trivially at most $\lfloor d/2 \rfloor$ disjoint pairs fit in $d$ vertices. Conversely, greedily pairing one vertex from a currently largest class with one vertex from a second distinct class maintains the invariant that the maximum class size stays at most half the remaining vertices once it drops below or equals half, achieving $\min(\lfloor d/2 \rfloor, d - L(M))$ pairs. $\square$
 
 Consequently, for $d \ge 2$,
 $$r(G) = \min\!\left(\left\lfloor \frac{d}{2} \right\rfloor,\; d - L_{\min}(G)\right), \qquad L_{\min}(G) = \min\{L(M) : M \text{ is a maximum matching of } G\}.$$
@@ -73,24 +73,24 @@ Conversely, any choice of injective assignment $A \hookrightarrow \mathcal{K}$ (
 $$F_M(u_K) = \big(N_G(u_K) \cap A\big) \sqcup F^{\mathrm{int}}(M_K)(u_K),$$
 where $F^{\mathrm{int}}(M_K)(u_K) \subseteq K \setminus \{u_K\}$ is the set of free neighbors of $u_K$ with respect to $M_K$.
 
-*Proof.* Since $u_K \in K \subseteq D$, $u_K$ has no neighbors in $C$ or in any other component $K' \in \mathcal{K} \setminus \{K\}$. Every $a \in A$ is matched by $M$ to some $w_a \in K_a \ne K$, so $u_K w_a \notin E(G)$; hence $a \in F_M(u_K) \iff a \in N_G(u_K) \cap A$. For edges $xy \in M$ inside $K \setminus \{u_K\}$, free-neighbor membership is determined purely by $M_K$. Finally, $(N_G(u_K) \cap A) \subseteq A$ and $F^{\mathrm{int}}(M_K)(u_K) \subseteq K$ are disjoint. $\square$
+**Proof.** Since $u_K \in K \subseteq D$, $u_K$ has no neighbors in $C$ or in any other component $K' \in \mathcal{K} \setminus \{K\}$. Every $a \in A$ is matched by $M$ to some $w_a \in K_a \ne K$, so $u_K w_a \notin E(G)$; hence $a \in F_M(u_K) \iff a \in N_G(u_K) \cap A$. For edges $xy \in M$ inside $K \setminus \{u_K\}$, free-neighbor membership is determined purely by $M_K$. Finally, $(N_G(u_K) \cap A) \subseteq A$ and $F^{\mathrm{int}}(M_K)(u_K) \subseteq K$ are disjoint. $\square$
 
 **Corollary 3.** For two distinct free components $K_1 \ne K_2 \in \mathcal{K}_{\mathrm{free}}(M)$,
 $$F_M(u_{K_1}) = F_M(u_{K_2}) \iff F^{\mathrm{int}}_{M_{K_1}}(u_{K_1}) = \emptyset \;\land\; F^{\mathrm{int}}_{M_{K_2}}(u_{K_2}) = \emptyset \;\land\; N_G(u_{K_1}) \cap A = N_G(u_{K_2}) \cap A.$$
 
-*Proof.* Since $K_1 \cap K_2 = \emptyset$ and both are disjoint from $A$, $F^{\mathrm{int}}_{M_{K_1}}(u_{K_1}) \subseteq K_1$ and $F^{\mathrm{int}}_{M_{K_2}}(u_{K_2}) \subseteq K_2$ can be equal if and only if both are empty. $\square$
+**Proof.** Since $K_1 \cap K_2 = \emptyset$ and both are disjoint from $A$, $F^{\mathrm{int}}_{M_{K_1}}(u_{K_1}) \subseteq K_1$ and $F^{\mathrm{int}}_{M_{K_2}}(u_{K_2}) \subseteq K_2$ can be equal if and only if both are empty. $\square$
 
 ### 3.3 Good vs. Bad Factor-Critical Components
 
-Call a component $K \in \mathcal{K}$ **good* if there exist $u \in K$ and a perfect matching $M_K$ of $K \setminus \{u\}$ such that $F^{\mathrm{int}}(M_K)(u) \ne \emptyset$; otherwise call $K$ *bad**.
+Call a component $K \in \mathcal{K}$ **good if there exist $u \in K$ and a perfect matching $M_K$ of $K \setminus \{u\}$ such that $F^{\mathrm{int}}(M_K)(u) \ne \emptyset$; otherwise call $K$ bad**.
 
 By Corollary 3:
-- If a free component $K$ is **good*, choosing a good pair $(u_K, M_K)$ guarantees $F^{\mathrm{int}}(M_K)(u_K) \ne \emptyset$, which forces $u_K$ into a *singleton** $\sim_M$-class of size $1$ (never colliding with any other unmatched vertex!).
-- If a free component $K$ is **bad**, then for **every* $u \in K$ and every perfect matching $M_K$ of $K \setminus \{u\}$, $F^{\mathrm{int}}(M_K)(u) = \emptyset$, so $F_M(u) = N_G(u) \cap A$ depends only* on the choice of $u \in K$ via its $A$-signature $\sigma(u) = N_G(u) \cap A \subseteq A$.
+- If a free component $K$ is **good, choosing a good pair $(u_K, M_K)$ guarantees $F^{\mathrm{int}}(M_K)(u_K) \ne \emptyset$, which forces $u_K$ into a singleton** $\sim_M$-class of size $1$ (never colliding with any other unmatched vertex!).
+- If a free component $K$ is **bad**, then for **every $u \in K$ and every perfect matching $M_K$ of $K \setminus \{u\}$, $F^{\mathrm{int}}(M_K)(u) = \emptyset$, so $F_M(u) = N_G(u) \cap A$ depends only on the choice of $u \in K$ via its $A$-signature $\sigma(u) = N_G(u) \cap A \subseteq A$.
 
 **Lemma 4 (Polynomial-Time Good/Bad Characterization).** A factor-critical component $K \in \mathcal{K}$ is good if and only if there exist three distinct vertices $u, x, y \in K$ such that $xy \in E(K)$, $u$ is adjacent to exactly one of $\{x, y\}$, and $K \setminus \{u, x, y\}$ has a perfect matching.
 
-*Proof.* $(\Rightarrow)$ If $F^{\mathrm{int}}(M_K)(u) \ne \emptyset$, pick $x \in F^{\mathrm{int}}(M_K)(u)$ and let $y = M_K(x)$; then $xy \in E(K)$, $ux \in E(K)$, $uy \notin E(K)$, and $M_K \setminus \{xy\}$ is a perfect matching of $K \setminus \{u, x, y\}$. $(\Leftarrow)$ Extend a perfect matching of $K \setminus \{u, x, y\}$ by the edge $xy$; then the neighbor of $u$ in $\{x, y\}$ belongs to $F^{\mathrm{int}}(M_K)(u)$. $\square$
+**Proof.** $(\Rightarrow)$ If $F^{\mathrm{int}}(M_K)(u) \ne \emptyset$, pick $x \in F^{\mathrm{int}}(M_K)(u)$ and let $y = M_K(x)$; then $xy \in E(K)$, $ux \in E(K)$, $uy \notin E(K)$, and $M_K \setminus \{xy\}$ is a perfect matching of $K \setminus \{u, x, y\}$. $(\Leftarrow)$ Extend a perfect matching of $K \setminus \{u, x, y\}$ by the edge $xy$; then the neighbor of $u$ in $\{x, y\}$ belongs to $F^{\mathrm{int}}(M_K)(u)$. $\square$
 
 **Remark (Subtlety of Bad Components).** One might naively guess that a factor-critical component is bad if and only if it is a clique. This is **false**: the 5-vertex **bowtie** (two triangles sharing a central vertex $v_0$) is factor-critical and non-clique, yet every choice of $u$ and perfect matching of $K \setminus \{u\}$ forces $F^{\mathrm{int}}(M_K)(u) = \emptyset$ (if $u = v_0$, it is adjacent to both endpoints of both matched edges; if $u$ is in one triangle, $v_0$ must match into the other triangle, leaving $u$ adjacent to both endpoints of the matched edge in its own triangle and neither endpoint of the other). Lemma 4 handles all factor-critical components uniformly and exactly.
 
@@ -111,7 +111,7 @@ Let $\mathcal{S} = \{ N_G(u) \cap A : K \in \mathcal{K} \text{ bad},\; u \in K \
 
 **Theorem 5 (Exact Flow Equivalence).** For every integer $\ell \ge 1$, there exists a maximum matching $M$ of $G$ with $L(M) \le \ell$ if and only if $N(G, \ell)$ has an integral $s$-$t$ flow of value $|\mathcal{K}|$.
 
-*Proof. Note that the total capacity entering $t$ is $|A| + d = |\mathcal{K}|$. Thus any flow of value $|\mathcal{K}|$ must saturate every arc $a \to t$* ($a \in A$) and the bottleneck arc $w \to t$.
+Proof. Note that the total capacity entering $t$ is $|A| + d = |\mathcal{K}|$. Thus any flow of value $|\mathcal{K}|$ must saturate every arc $a \to t$ ($a \in A$) and the bottleneck arc $w \to t$.
 - $(\Rightarrow)$ Given a maximum matching $M$ with $L(M) \le \ell$: route each $K_a$ ($a \in A$) via $s \to K_a \to a \to t$; route each good free component $K$ via $s \to K \to g \to w \to t$; route each bad free component $K$ with unmatched vertex $u_K$ via $s \to K \to (N_G(u_K) \cap A) \to w \to t$. Because $L(M) \le \ell$, at most $\ell$ bad free components share any signature $S$, respecting the capacity $\ell$ on $S \to w$. This gives an integral flow of value $|\mathcal{K}|$.
 - $(\Leftarrow)$ Given an integral flow $f$ of value $|\mathcal{K}|$, every $s \to K$ carries flow $1$ and every $a \to t$ carries flow $1$. Since all $K$-outgoing arcs have capacity $1$, each $K \in \mathcal{K}$ routes its unit flow to a unique target: either a unique $a \in A$ (defining an injection $A \hookrightarrow \mathcal{K}$), or $g$ (if $K$ is good, pick a good pair $(u_K, M_K)$), or a signature $S \in \mathcal{S}$ (if $K$ is bad, pick $u_K \in K$ with $N_G(u_K) \cap A = S$ and any perfect matching of $K \setminus \{u_K\}$). Combining with a perfect matching of $G[C]$ yields a maximum matching $M$ of $G$. Every good free component has a singleton equivalence class (size $1 \le \ell$), and every signature $S$ receives at most $\ell$ bad free components via $S \to w$, so $L(M) \le \ell$. $\square$
 

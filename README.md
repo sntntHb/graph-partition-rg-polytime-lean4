@@ -1,5 +1,7 @@
 # Resolution of Problem 3.1 (Xu 2016): Computing $r(G)$ in Polynomial Time
 
+[![unsolved-science PR #4873](https://img.shields.io/badge/unsolved--science-PR%20%234873-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4873)
+
 This directory contains a complete affirmative resolution, pure Lean 4 formalization, and independent Python verification of **Problem 3.1** from Baogang Xu, *"Graph Partitions: Recent Progresses and Some Open Problems"*, *Advances in Mathematics (China)*, Vol. 45, No. 1 (Jan. 2016), pp. 1–20 (DOI: `10.11845/sxjz.2015001a`).
 
 ## Verbatim Problem Statement (Xu 2016, p. 11)
