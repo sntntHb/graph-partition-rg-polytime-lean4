@@ -1,0 +1,16 @@
+{
+  "title": "Resolution of Problem 3.1 (Xu 2016): Computing $r(G)$ in Polynomial Time",
+  "description": "This directory contains a complete affirmative resolution, pure Lean 4 formalization, and independent Python verification of Problem 3.1 from Baogang Xu, \"Graph Partitions: Recent Progresses and Some Open Problems\", Advances in Mathematics (China), Vol. 45, No. 1 (Jan. 2016), pp. 1–20 (DOI: 10.11845/sxjz.2015001a).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
