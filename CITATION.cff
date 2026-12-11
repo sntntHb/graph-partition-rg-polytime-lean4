@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/graph-partition-rg-polytime-lean4"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25075994"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25075994"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25075993"
+    description: "Zenodo concept DOI (all versions)"

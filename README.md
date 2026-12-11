@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4873](https://img.shields.io/badge/unsolved--science-PR%20%234873-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4873)
 [![Verify Lean 4](https://github.com/sntntHb/graph-partition-rg-polytime-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/graph-partition-rg-polytime-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075994.svg)](https://doi.org/10.5281/zenodo.25075994)
 
 This directory contains a complete affirmative resolution, pure Lean 4 formalization, and independent Python verification of **Problem 3.1** from Baogang Xu, *"Graph Partitions: Recent Progresses and Some Open Problems"*, *Advances in Mathematics (China)*, Vol. 45, No. 1 (Jan. 2016), pp. 1–20 (DOI: `10.11845/sxjz.2015001a`).
 
